@@ -1,115 +1,419 @@
-# プライバシーポリシー
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>プライバシーポリシー｜お返し帳（Gift Ledger）</title>
+  <meta name="description" content="冠婚葬祭・お返し管理アプリ「お返し帳（Gift Ledger）」のプライバシーポリシーです。" />
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --primary: #1b2a4a;
+      --accent: #9a7b4f;
+      --accent-soft: #f5efe6;
+      --text: #1f2937;
+      --muted: #5b6472;
+      --border: #e5e2dc;
+      --highlight-bg: #fff8eb;
+      --highlight-border: #e6cfa3;
+    }
 
-【運営者名または開発者名】（以下「当方」といいます。）は、当方が提供するスマートフォン向けアプリケーション「お返し帳（Gift Ledger）」（以下「本アプリ」といいます。）における、利用者に関する情報の取り扱いについて、以下のとおりプライバシーポリシー（以下「本ポリシー」といいます。）を定めます。
+    * {
+      box-sizing: border-box;
+    }
 
----
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", YuGothic, Meiryo, sans-serif;
+      line-height: 1.85;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
 
-## 第1条（基本方針およびデータの保存方式）
+    header {
+      background-color: var(--primary);
+      color: #ffffff;
+      padding: 40px 20px 36px;
+      border-bottom: 4px solid var(--accent);
+    }
 
-1. 本アプリは、利用者のプライバシーを尊重し、利用者が本アプリ内に入力する冠婚葬祭・贈答に関する記録データを、**利用者の端末内（ローカルストレージ）にのみ保存する設計**を採用しています。
-2. 本アプリにはアカウント登録機能およびログイン機能はなく、利用者が入力した記録データが当方の管理するサーバーや外部クラウドへ自動的に送信・収集されることはありません。
-3. 当方は、個人情報の保護に関する法律（個人情報保護法）その他関係法令およびガイドラインを遵守し、利用者に関する情報を適切に取り扱います。
+    .header-inner {
+      max-width: 820px;
+      margin: 0 auto;
+    }
 
----
+    .app-label {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: #e5c58a;
+      background: rgba(255, 255, 255, 0.12);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
 
-## 第2条（利用者が本アプリに入力する情報の取り扱い）
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
 
-1. 利用者は、本アプリの機能を利用するにあたり、以下の情報を任意に入力し、端末内に保存することができます。
-   - 行事に関する情報（行事名、行事区分、行事日、メモ）
-   - 贈答のお相手に関する情報（氏名、関係性、住所・連絡先メモ）
-   - いただいたお祝い・香典に関する情報（現金・品物の区分、品名、金額、受取日）
-   - お返しに関する情報（対応ステータス、お返し品名、お返し金額、発送日、メモ）
-2. 前項の情報はすべて利用者自身の端末内にのみ保存され、当方が閲覧、取得、複製、または第三者へ提供することはありません。
-3. 本アプリには第三者（お相手）の氏名や住所・連絡先等を記録できる欄がありますが、これらの情報の入力・管理・保護は利用者ご自身の責任において行ってください。
+    .header-meta {
+      margin: 0;
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.8);
+    }
 
----
+    main {
+      max-width: 820px;
+      margin: 32px auto 64px;
+      padding: 0 20px;
+    }
 
-## 第3条（アプリ内課金に伴い取得・送信される情報）
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 32px;
+      box-shadow: 0 2px 12px rgba(27, 42, 74, 0.04);
+    }
 
-本アプリでは、Pro版（買い切り・非消耗型アプリ内課金）の購入処理、購入状態の確認、および機種変更時等の「購入の復元」機能を提供するために、以下の第三者サービスを利用しています。
+    .lead {
+      margin-top: 0;
+      margin-bottom: 24px;
+    }
 
-### 1. Apple Inc.（App Store / StoreKit）
-- **取り扱われる情報**：Apple IDに紐づく購入トランザクション情報、決済情報、レシート情報
-- **利用目的**：アプリ内課金の決済処理、領収書発行、購入状態の復元
-- **備考**：クレジットカード番号等の決済情報はApple Inc.によって直接処理され、当方が取得することはありません。
-- **プライバシーポリシー**：https://www.apple.com/jp/legal/privacy/
+    .summary-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 18px 20px;
+      margin-bottom: 32px;
+    }
 
-### 2. RevenueCat, Inc.（RevenueCat SDK）
-- **取り扱われる情報**：
-  - 本アプリ内で自動生成される匿名のアプリユーザー識別子（Anonymous App User ID）
-  - アプリ内課金の購入履歴、商品識別子、エンタイトルメント（Pro版有効化）の状態、レシート検証データ
-  - SDKの正常動作に必要な最小限の端末・アプリ情報（OS種別・バージョン、アプリバージョン、言語・地域設定等）
-- **利用目的**：アプリ内課金の購入状態の検証、Pro版機能の有効化、購入の復元、不正利用防止および決済基盤の維持・改善
-- **個人との紐付け**：本アプリはアカウント登録を行わないため、氏名・メールアドレス等の個人を直接特定できる情報をRevenueCatに送信することはありません。また、広告配信や他社アプリ・Webサイトを横断したトラッキングには一切使用しません。
-- **プライバシーポリシー**：https://www.revenuecat.com/privacy/
+    .summary-box h2 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      color: var(--primary);
+      border: none;
+      padding: 0;
+    }
 
----
+    .summary-box ul {
+      margin: 0;
+      padding-left: 20px;
+      font-size: 14.5px;
+    }
 
-## 第4条（バックアップ・エクスポートおよび復元機能）
+    .summary-box li {
+      margin-bottom: 4px;
+    }
 
-1. Pro版では、端末内に保存された行事および記録データをJSON形式またはCSV形式で書き出し（エクスポート）、あるいは書き出したデータから復元（インポート）する機能を提供しています。
-2. エクスポート機能を実行した場合、データはOS標準の共有機能（シェアシート等）または端末のダウンロード機能を通じて、**利用者自身が選択した保存先・外部アプリ・送信先**へ渡されます。
-3. エクスポートされたファイルには、利用者が入力したお相手の氏名・住所・連絡先メモ・金額等の個人情報が含まれます。書き出し後のファイルの保管、暗号化、共有先での取り扱いおよび削除については、利用者ご自身の責任で管理してください。
+    h2 {
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--primary);
+      border-bottom: 1.5px solid var(--border);
+    }
 
----
+    h3 {
+      margin: 22px 0 8px;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--primary);
+    }
 
-## 第5条（取得しない情報および利用しない機能）
+    p {
+      margin: 0 0 14px;
+    }
 
-本アプリは、以下の情報の取得および機能の組み込みを一切行っていません。
-- 氏名、メールアドレス、電話番号、生年月日等の利用者アカウント情報
-- 位置情報（GPS等）
-- カメラ、写真ライブラリ、マイク、端末の連絡先（電話帳）へのアクセス
-- 広告識別子（IDFA等）の取得、App Tracking Transparency（ATT）を伴うトラッキング、第三者広告SDK
-- 利用者の行動履歴を収集する第三者アナリティクスSDK（Google Analytics、Firebase Analytics等）
+    ul, ol {
+      margin: 0 0 16px;
+      padding-left: 22px;
+    }
 
----
+    li {
+      margin-bottom: 6px;
+    }
 
-## 第6条（第三者提供および国外への情報移転）
+    .service-block {
+      background: #f9fafb;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 14px 0 18px;
+    }
 
-1. 当方は、法令に基づく場合を除き、利用者の同意なく個人情報を第三者へ提供しません。
-2. 第3条に記載のとおり、アプリ内課金の管理・検証のため、匿名識別子および購入検証データが米国に所在する RevenueCat, Inc. のサーバーへ送信・処理される場合があります。RevenueCat, Inc. は適切なセキュリティ基準およびデータ保護措置を講じてデータを取り扱っています。
+    .service-block h3 {
+      margin-top: 0;
+    }
 
----
+    .contact-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0 8px;
+      font-size: 15px;
+    }
 
-## 第7条（データの保存期間および削除方法）
+    .contact-table th,
+    .contact-table td {
+      border: 1px solid var(--border);
+      padding: 12px 14px;
+      text-align: left;
+      vertical-align: top;
+    }
 
-1. **端末内の記録データ**：利用者が本アプリ内で個別の行事・記録を削除した場合、または本アプリを端末からアンインストールした場合、端末内のローカルデータは削除されます。
-2. **OS標準バックアップに関する注意**：iCloudバックアップ等のOSまたは端末メーカーが提供するバックアップ機能が有効になっている場合、端末内データが利用者ご自身のバックアップ領域に含まれることがあります。バックアップの管理・削除は端末の設定から行ってください。
-3. **課金検証データ**：RevenueCatが保持する匿名の購入検証データは、購入の復元機能の提供および法令・会計上の義務の履行に必要な期間保持されます。削除を希望される場合は、第11条のお問い合わせ窓口までご連絡ください。
+    .contact-table th {
+      width: 32%;
+      background: #f8f7f4;
+      color: var(--primary);
+      font-weight: 600;
+    }
 
----
+    .placeholder {
+      background: var(--highlight-bg);
+      border: 1px dashed var(--highlight-border);
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-weight: 600;
+      color: #8a5a00;
+    }
 
-## 第8条（安全管理措置）
+    a {
+      color: #1d4ed8;
+      text-decoration: underline;
+      word-break: break-all;
+    }
 
-当方は、本アプリの開発・運用において、不要な個人情報を収集しない設計（データ最小化）を徹底するとともに、通信が発生する課金検証処理については暗号化通信（HTTPS / TLS）を用い、情報の漏えい、滅失または毀損の防止に努めます。また、利用者においても、端末のパスコード・生体認証ロックの設定やOSの最新化など、適切な端末管理を行うことを推奨します。
+    a:hover {
+      opacity: 0.8;
+    }
 
----
+    .footer-meta {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--muted);
+      text-align: right;
+    }
 
-## 第9条（未成年者の利用）
+    footer {
+      text-align: center;
+      padding: 24px 20px 40px;
+      font-size: 13px;
+      color: var(--muted);
+    }
 
-未成年者が本アプリを利用する場合、特にアプリ内課金（Pro版の購入）を行う際は、必ず親権者等の法定代理人の同意を得たうえで行ってください。当方は、未成年者から意図的に個人情報を直接収集することはありません。
+    footer nav {
+      margin-bottom: 10px;
+    }
 
----
+    footer nav a {
+      color: var(--muted);
+      margin: 0 10px;
+      text-decoration: none;
+    }
 
-## 第10条（お問い合わせ時にいただく情報）
+    footer nav a:hover {
+      text-decoration: underline;
+    }
 
-利用者が第11条の窓口へメール等でお問い合わせを行った場合、当方はお問い合わせ内容、返信先メールアドレスその他利用者が任意に提供した情報を取得します。これらの情報は、お問い合わせへの回答、不具合調査およびサポート対応の目的のみに利用し、目的達成後は適切な期間を経て削除します。
+    @media (max-width: 600px) {
+      header {
+        padding: 32px 16px 28px;
+      }
+      header h1 {
+        font-size: 23px;
+      }
+      .card {
+        padding: 24px 18px;
+        border-radius: 12px;
+      }
+      .contact-table th,
+      .contact-table td {
+        display: block;
+        width: 100%;
+      }
+      .contact-table th {
+        border-bottom: none;
+        padding-bottom: 6px;
+      }
+      .contact-table td {
+        padding-top: 6px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <span class="app-label">お返し帳（Gift Ledger）</span>
+      <h1>プライバシーポリシー</h1>
+      <p class="header-meta">制定日：2026年12月11日</p>
+    </div>
+  </header>
 
----
+  <main>
+    <article class="card">
+      <p class="lead">
+        Kenshin Terada（以下「当方」といいます。）は、当方が提供するスマートフォン向けアプリケーション「お返し帳（Gift Ledger）」（以下「本アプリ」といいます。）における、利用者に関する情報の取り扱いについて、以下のとおりプライバシーポリシー（以下「本ポリシー」といいます。）を定めます。
+      </p>
 
-## 第11条（プライバシーポリシーの変更）
+      <div class="summary-box">
+        <h2>本アプリのプライバシー保護の要点</h2>
+        <ul>
+          <li>ご祝儀・香典・お相手情報などの記録データは<strong>すべてお使いの端末内のみ</strong>に保存され、当方のサーバーへ送信されません。</li>
+          <li>アカウント登録やログインは不要です。広告SDKや行動追跡（トラッキング）機能も一切組み込んでいません。</li>
+          <li>Pro版（買い切り）の購入処理および購入復元のためにのみ、Apple（App Store）および RevenueCat, Inc. の決済検証基盤を利用します。</li>
+        </ul>
+      </div>
 
-当方は、法令の改正、本アプリの機能追加・仕様変更その他必要に応じて、本ポリシーの内容を改定することがあります。重要な変更を行う場合は、本アプリ内または本ポリシー公開ページにて分かりやすく周知します。改定後の本ポリシーは、公開ページに掲載した時点から効力を生じるものとします。
+      <h2>第1条（基本方針およびデータの保存方式）</h2>
+      <ol>
+        <li>本アプリは、利用者のプライバシーを尊重し、利用者が本アプリ内に入力する冠婚葬祭・贈答に関する記録データを、利用者の端末内（ローカルストレージ）にのみ保存する設計を採用しています。</li>
+        <li>本アプリにはアカウント登録機能およびログイン機能はなく、利用者が入力した記録データが当方の管理するサーバーや外部クラウドへ自動的に送信・収集されることはありません。</li>
+        <li>当方は、個人情報の保護に関する法律（個人情報保護法）その他関係法令およびガイドラインを遵守し、利用者に関する情報を適切に取り扱います。</li>
+      </ol>
 
----
+      <h2>第2条（利用者が本アプリに入力する情報の取り扱い）</h2>
+      <ol>
+        <li>利用者は、本アプリの機能を利用するにあたり、以下の情報を任意に入力し、端末内に保存することができます。
+          <ul>
+            <li>行事に関する情報（行事名、行事区分、行事日、メモ）</li>
+            <li>贈答のお相手に関する情報（氏名、関係性、住所・連絡先メモ）</li>
+            <li>いただいたお祝い・香典に関する情報（現金・品物の区分、品名、金額、受取日）</li>
+            <li>お返しに関する情報（対応ステータス、お返し品名、お返し金額、発送日、メモ）</li>
+          </ul>
+        </li>
+        <li>前項の情報はすべて利用者自身の端末内にのみ保存され、当方が閲覧、取得、複製、または第三者へ提供することはありません。</li>
+        <li>本アプリには第三者（お相手）の氏名や住所・連絡先等を記録できる欄がありますが、これらの情報の入力・管理・保護は利用者ご自身の責任において行ってください。</li>
+      </ol>
 
-## 第12条（運営者情報・お問い合わせ窓口）
+      <h2>第3条（アプリ内課金に伴い取得・送信される情報）</h2>
+      <p>
+        本アプリでは、Pro版（買い切り・非消耗型アプリ内課金）の購入処理、購入状態の確認、および機種変更時等の「購入の復元」機能を提供するために、以下の第三者サービスを利用しています。
+      </p>
 
-本ポリシーおよび本アプリにおける利用者情報の取り扱いに関するお問い合わせは、以下の窓口までご連絡ください。
+      <div class="service-block">
+        <h3>1. Apple Inc.（App Store / StoreKit）</h3>
+        <ul>
+          <li><strong>取り扱われる情報</strong>：Apple IDに紐づく購入トランザクション情報、決済情報、レシート情報</li>
+          <li><strong>利用目的</strong>：アプリ内課金の決済処理、領収書発行、購入状態の復元</li>
+          <li><strong>備考</strong>：クレジットカード番号等の決済情報は Apple Inc. によって直接処理され、当方が取得することはありません。</li>
+          <li><strong>プライバシーポリシー</strong>：<a href="https://www.apple.com/jp/legal/privacy/" target="_blank" rel="noopener noreferrer">https://www.apple.com/jp/legal/privacy/</a></li>
+        </ul>
+      </div>
 
-- **運営者名**：【氏名または屋号・法人名】
-- **アプリ名**：お返し帳（Gift Ledger）
-- **連絡先メールアドレス**：【support@example.com】
-- **サポートURL**：【https://example.com/support】（任意）
+      <div class="service-block">
+        <h3>2. RevenueCat, Inc.（RevenueCat SDK）</h3>
+        <ul>
+          <li><strong>取り扱われる情報</strong>：
+            <ul>
+              <li>本アプリ内で自動生成される匿名のアプリユーザー識別子（Anonymous App User ID）</li>
+              <li>アプリ内課金の購入履歴、商品識別子、エンタイトルメント（Pro版有効化）の状態、レシート検証データ</li>
+              <li>SDKの正常動作に必要な最小限の端末・アプリ情報（OS種別・バージョン、アプリバージョン、言語・地域設定等）</li>
+            </ul>
+          </li>
+          <li><strong>利用目的</strong>：アプリ内課金の購入状態の検証、Pro版機能の有効化、購入の復元、不正利用防止および決済基盤の維持・改善</li>
+          <li><strong>個人との紐付けおよびトラッキング</strong>：本アプリはアカウント登録を行わないため、氏名・メールアドレス等の個人を直接特定できる情報を RevenueCat に送信することはありません。また、広告配信や他社アプリ・Webサイトを横断したトラッキングには一切使用しません。</li>
+          <li><strong>プライバシーポリシー</strong>：<a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">https://www.revenuecat.com/privacy/</a></li>
+        </ul>
+      </div>
 
-制定日：2026年12月【日】日
+      <h2>第4条（バックアップ・エクスポートおよび復元機能）</h2>
+      <ol>
+        <li>Pro版では、端末内に保存された行事および記録データを JSON 形式または CSV 形式で書き出し（エクスポート）、あるいは書き出したデータから復元（インポート）する機能を提供しています。</li>
+        <li>エクスポート機能を実行した場合、データはOS標準の共有機能（シェアシート等）または端末のダウンロード機能を通じて、利用者自身が選択した保存先・外部アプリ・送信先へ渡されます。</li>
+        <li>エクスポートされたファイルには、利用者が入力したお相手の氏名・住所・連絡先メモ・金額等の個人情報が含まれます。書き出し後のファイルの保管、暗号化、共有先での取り扱いおよび削除については、利用者ご自身の責任で管理してください。</li>
+      </ol>
+
+      <h2>第5条（取得しない情報および利用しない機能）</h2>
+      <p>本アプリは、以下の情報の取得および機能の組み込みを一切行っていません。</p>
+      <ul>
+        <li>氏名、メールアドレス、電話番号、生年月日等の利用者アカウント情報</li>
+        <li>位置情報（GPS等）</li>
+        <li>カメラ、写真ライブラリ、マイク、端末の連絡先（電話帳）へのアクセス</li>
+        <li>広告識別子（IDFA等）の取得、App Tracking Transparency（ATT）を伴うトラッキング、第三者広告SDK</li>
+        <li>利用者の行動履歴を収集する第三者アナリティクスSDK（Google Analytics、Firebase Analytics等）</li>
+      </ul>
+
+      <h2>第6条（第三者提供および国外への情報移転）</h2>
+      <ol>
+        <li>当方は、法令に基づく場合を除き、利用者の同意なく個人情報を第三者へ提供しません。</li>
+        <li>第3条に記載のとおり、アプリ内課金の管理・検証のため、匿名識別子および購入検証データが米国に所在する RevenueCat, Inc. のサーバーへ送信・処理される場合があります。RevenueCat, Inc. は適切なセキュリティ基準およびデータ保護措置を講じてデータを取り扱っています。</li>
+      </ol>
+
+      <h2>第7条（データの保存期間および削除方法）</h2>
+      <ol>
+        <li><strong>端末内の記録データ</strong>：利用者が本アプリ内で個別の行事・記録を削除した場合、または本アプリを端末からアンインストールした場合、端末内のローカルデータは削除されます。</li>
+        <li><strong>OS標準バックアップに関する注意</strong>：iCloudバックアップ等のOSまたは端末メーカーが提供するバックアップ機能が有効になっている場合、端末内データが利用者ご自身のバックアップ領域に含まれることがあります。バックアップの管理・削除は端末の設定から行ってください。</li>
+        <li><strong>課金検証データ</strong>：RevenueCat が保持する匿名の購入検証データは、購入の復元機能の提供および法令・会計上の義務の履行に必要な期間保持されます。削除を希望される場合は、第12条のお問い合わせ窓口までご連絡ください。</li>
+      </ol>
+
+      <h2>第8条（安全管理措置）</h2>
+      <p>
+        当方は、本アプリの開発・運用において、不要な個人情報を収集しない設計（データ最小化）を徹底するとともに、通信が発生する課金検証処理については暗号化通信（HTTPS / TLS）を用い、情報の漏えい、滅失または毀損の防止に努めます。また、利用者においても、端末のパスコード・生体認証ロックの設定やOSの最新化など、適切な端末管理を行うことを推奨します。
+      </p>
+
+      <h2>第9条（未成年者の利用）</h2>
+      <p>
+        未成年者が本アプリを利用する場合、特にアプリ内課金（Pro版の購入）を行う際は、必ず親権者等の法定代理人の同意を得たうえで行ってください。当方は、未成年者から意図的に個人情報を直接収集することはありません。
+      </p>
+
+      <h2>第10条（お問い合わせ時にいただく情報）</h2>
+      <p>
+        利用者が第12条の窓口へメール等でお問い合わせを行った場合、当方はお問い合わせ内容、返信先メールアドレスその他利用者が任意に提供した情報を取得します。これらの情報は、お問い合わせへの回答、不具合調査およびサポート対応の目的のみに利用し、目的達成後は適切な期間を経て削除します。
+      </p>
+
+      <h2>第11条（プライバシーポリシーの変更）</h2>
+      <p>
+        当方は、法令の改正、本アプリの機能追加・仕様変更その他必要に応じて、本ポリシーの内容を改定することがあります。重要な変更を行う場合は、本アプリ内または本ポリシー公開ページにて分かりやすく周知します。改定後の本ポリシーは、本ページに掲載した時点から効力を生じるものとします。
+      </p>
+
+      <h2>第12条（運営者情報・お問い合わせ窓口）</h2>
+      <p>本ポリシーおよび本アプリにおける利用者情報の取り扱いに関するお問い合わせは、以下の窓口までご連絡ください。</p>
+
+      <table class="contact-table">
+        <tr>
+          <th>運営者名</th>
+          <td>Kenshin Terada</td>
+        </tr>
+        <tr>
+          <th>対象アプリ</th>
+          <td>お返し帳（Gift Ledger）</td>
+        </tr>
+        <tr>
+          <th>お問い合わせメール</th>
+          <td><a href="mailto:key999osaka@gmail.com">key999osaka@gmail.com</a></td>
+        </tr>
+        <tr>
+          <th>サポートページ</th>
+          <td><a href="./support.html">サポート・よくある質問ページ</a></td>
+        </tr>
+      </table>
+
+      <div class="footer-meta">
+        制定日：2026年12月11日
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <nav>
+      <a href="./support.html">サポート</a>
+      <a href="./privacy-policy.html">プライバシーポリシー</a>
+    </nav>
+    <p>&copy; 2026 Kenshin Terada All rights reserved.</p>
+  </footer>
+</body>
+</html>
